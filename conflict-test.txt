@@ -1,1 +1,1 @@
-<p>Feature conflict line</p>
+<p>Main conflict line</p>
