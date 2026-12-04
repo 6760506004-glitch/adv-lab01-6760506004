@@ -4,4 +4,4 @@
 - main: โค้ดที่พร้อมใช้งาน
 - feature/*: พัฒนาความสามารถใหม่
 - bugfix/*: แก้ข้อผิดพลาด
-- รวมเข้า main หลังตรวจสอบแล้ว
+- รวมเข้า main หลังตรวจสอบแล้ว- Fixed typo: Welcom -> Welcome in index.html
